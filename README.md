@@ -1,36 +1,33 @@
-# Logistics-Delivery-Performance-Analysis
+# Logistics Delivery Exception & Operational Risk Analysis
 
-**Executive Summary**
+ ## Executive Summary
 
-This project analyzes shipment performance for a mid-sized logistics company using SQL and Power BI. The goal was to understand where delivery delays are happening and which operational factors are most associated with poor shipping performance. The analysis found that California recorded the highest number of late deliveries, Fulfillment Center warehouses had the longest average dispatch lead time, and Rail shipments showed the highest average transit days. Carrier and mode comparisons also showed that longer delays were not always explained by route distance alone, suggesting potential operational inefficiencies in certain shipping methods and warehouse processes.
+This project analyzes delivery exceptions and operational risk signals for a mid-sized logistics company using SQL and Power BI. The goal was to identify where late deliveries, dispatch delays, carrier inefficiencies, and unexplained delivery gaps were concentrated. The goal was to understand where delivery delays are happening and which operational factors are most associated with poor shipping performance. The analysis found that California recorded the highest number of late deliveries, Fulfillment Center warehouses had the longest average dispatch lead time, and Rail shipments showed the highest average transit days. Carrier and mode comparisons also showed that longer delays were not always explained by route distance alone, suggesting potential operational inefficiencies in certain shipping methods and warehouse processes.
 
- ****
 
-**Business Problem:**
+ ## Why This Project Supports My Data Quality and Risk Positioning
 
+Although this is not a fraud analytics project, it demonstrates the same analytical pattern used in risk and anomaly detection work: define expected performance, identify exceptions, compare patterns across operational dimensions, and recommend follow-up.
+
+The project focuses on late-delivery flags, dispatch delays, carrier performance gaps, and cases where distance alone does not explain delivery delays.
+
+ ## Business Problem:
 A mid-sized logistics company has been receiving more customer complaints about delayed deliveries and inconsistent shipping performance. Management wants to understand which factors are most associated with late shipments, whether delays are concentrated in certain regions, carriers, warehouses, or shipping modes, and where operational improvements should be prioritized.
 
- ****
-
-**KPI focus**
-
+ ## KPI focus
 - On-time delivery rate
 - Average delivery delay in days
 - Average dispatch lead time
 - Late-delivery rate by carrier
 - Late-delivery rate by region or warehouse
 
- ****
-
-**Dataset Overview:**
+ ## Dataset Overview
 
 - 1 row represents shipping information for 1 order
 - 5000 rows 28 columns
 - Date range: 2023-2026
 
- ****
-
-**Tools & Skills Used:**
+ ## Tools & Skills Used
 
 - **SQL (MySQL)** → Data cleaning & transformation
 - **Power BI** → Analysis & visualization
@@ -38,34 +35,25 @@ A mid-sized logistics company has been receiving more customer complaints about 
 - **Business Problem Framing**
 - **Data-to-Insight Translation**
 
- ****
-
-**Cleaning Summary:**
+ ## Cleaning Summary
 
 - Standardize Categorical value into a proper format
 - Standardize the date format on order_date, dispatch_date, estimated_delivery, actual_delivery column
 - Replacing inconsistent values (blank, unknown, symbols) into NULL values
 - Fixing data type so it’s in line with the value
-
- ****
  
-**Key Metrics Created:**
+ ## Key Metrics Created
 - **Dispatch Lead Time** → Days between order and dispatch
 - **Transit Time** → Days between dispatch and delivery
 - **Delivery Delay Days** → Actual delivery date – estimated delivery date
 - **Late Delivery Flag** → Whether shipment was delivered late
-
- ****
  
-**Key Decisions & Assumptions:**
+ ## Key Decisions & Assumptions
 - Delivery Category classification is based on business assumptions
 
- ****
+ ## Exploratory Analysis
 
-**Exploratory Analysis:**
-
-  Key questions explored:
-
+  **Key questions explored:**
   1. What percentage of shipments are delivered late?
   2. Which regions have the highest late delivery rates?
   3. Do certain carriers have worse delay performance?
@@ -73,9 +61,7 @@ A mid-sized logistics company has been receiving more customer complaints about 
   5. Are delays caused more by dispatch issues or transit inefficiencies?
   6. Do warehouse types affect dispatch speed?
 
- ****
-
-**Key Findings:**
+ ## Key Findings
 
 1. Late deliveries are a significant issue. Almost 63% of orders are delivered after the estimated date, confirming customer complaints. And 91% of late deliveries are delivered more than 7 days from estimated date.
 
@@ -147,9 +133,7 @@ A mid-sized logistics company has been receiving more customer complaints about 
       <img width="863" height="528" alt="6 4" src="https://github.com/user-attachments/assets/7833488f-359e-4a1e-b7d5-0670f48aa191" />
 
 
- ****
-
-**Recommended Next Steps:**
+ ## Recommended Next Steps
 
 1. Investigate Dispatch Delays at Fulfillment Centers
     - Analyze internal processing time between order creation and dispatch
